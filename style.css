@@ -1,0 +1,97 @@
+.container{
+   max-width:1440px;
+   width: 100%;
+   margin: auto;
+   padding: 10px;
+}
+
+.boxes-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.box{
+    min-height: 100px;
+    border-radius: 2px;
+}
+
+/* DESKTOP VERSION - Large screens */
+@media (min-width: 769px) {
+    .box:nth-child(1),
+    .box:nth-child(2) {
+        flex: 1 1 calc(50% - 5px);
+        min-height: 120px;
+    }
+    
+    .box:nth-child(3),
+    .box:nth-child(4),
+    .box:nth-child(5) {
+        flex: 1 1 calc(33.333% - 7px);
+        min-height: 100px;
+    }
+    
+    .box:nth-child(6),
+    .box:nth-child(7),
+    .box:nth-child(8),
+    .box:nth-child(9) {
+        flex: 1 1 calc(25% - 8px);
+        min-height: 100px;
+    }
+}
+
+/* MOBILE VERSION - Small screens */
+@media (max-width: 768px) {
+    .box:nth-child(1),
+    .box:nth-child(2),
+    .box:nth-child(3),
+    .box:nth-child(4),
+    .box:nth-child(5) {
+        flex: 1 1 100%;
+        min-height: 90px;
+    }
+    
+    .box:nth-child(6),
+    .box:nth-child(7),
+    .box:nth-child(8),
+    .box:nth-child(9) {
+        flex: 1 1 calc(50% - 5px);
+        min-height: 90px;
+    }
+}
+
+.yellow{
+    background-color: rgb(255, 200, 0);
+}
+
+.green{
+    background-color: rgb(34, 139, 99);
+}
+
+.green-dark{
+    background-color: rgb(34, 139, 99);
+}
+
+.red{
+    background-color: rgb(236, 72, 98);
+}
+
+.cyan{
+    background-color: rgb(0, 187, 221);
+}
+
+.gray-light{
+    background-color: rgb(153, 153, 153);
+}
+
+.gray{
+    background-color: rgb(118, 120, 128);
+}
+
+.black{
+    background-color: rgb(52, 56, 61);
+}
+
+.blue{
+    background-color: rgb(57, 113, 207);
+}
